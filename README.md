@@ -2,7 +2,7 @@
 
 Lightweight Vision–Language Guidance for UAV Semantic Segmentation
 
-Research materials: [Paper (PDF)](docs/paper.pdf) · [BibTeX](citation.bib)
+Research materials: [Paper](https://ieeexplore.ieee.org/document/11769228) · [BibTeX](citation.bib)
 
 Small objects and visually similar classes make aerial segmentation difficult for compact visual models. LVG-UAVSeg augments SegFormer-B0 with frozen language representations: 24 class prompts produce 512-dimensional CLIP embeddings, which support pixel–text similarity and semantic-context fusion. Visual, guided and similarity logits combine into a segmentation map.
 
